@@ -1,0 +1,13 @@
+# Shri Kashi Trip — independent redesign concept
+A mobile-first travel experience prototype by [KLYRO Labs](https://klyrolabs.in). Not affiliated with or operated by Shri Kashi Trip. No real booking, payment, personal-data collection, or dispatch of enquiries.
+
+## Demo
+- Three-mode cab fare calculator with six vehicles, local time/km packages, airport transfer and outstation minimum billable kilometres.
+- Destination filtering, boat option cards, and clickable vehicle comparisons.
+- Rule-based Smart Kashi Yatra Planner: selected sights, duration, travel pace, group size, preferences, editable order and downloadable enquiry summary.
+- Clearly marked reference estimates and unscheduled destinations, no invented customer reviews or availability.
+- Original SVG illustration and custom CSS; no third-party photo assets or copied logos.
+
+Run locally: `python3 -m http.server 8000`, then open http://localhost:8000.
+Deploy as a static site from repository root, with no build command.
+Published reference fares: [official website](https://shrikashitrip.com/) and [boat information](https://shrikashitrip.com/boat-booking-in-varanasi-for-ganga-aarti/). Always confirm actual pricing, capacity, road distance and availability. Visuals are illustrative.
