@@ -21,3 +21,5 @@ Ten separate pages: Home, Tours, Cabs, Boats, Stays, Family, Destinations, Galle
 
 ### Page-wide 3D route (reference revision)
 The cab is a transparent, click-through canvas overlay that travels along a winding gold SVG route directly over the website. It begins on the upper right, sweeps diagonally left and down on scroll, and follows additional section-dependent waypoints. No floating card. The visible motion toggle and reduced-motion preference allow visitors to disable it. The larger interactive cab model remains on the dedicated Cabs page.
+
+Performance revision: scroll events are coalesced into a single animation frame; the 3D model is repainted only when its quantized orientation or canvas size changes. CSS transform compositing moves the cab; the route is static and no continuous render loop runs.
