@@ -15,3 +15,6 @@ Published reference fares: [official website](https://shrikashitrip.com/) and [b
 ### Added in the enhanced demo
 - Three curated trip templates, side-by-side trip comparison, interactive schematic destination explorer.
 - Browser-local departure checklist and save/restore itinerary, print-friendly plan. No tracking or transmission to a server.
+
+### Photo-rich multi-page edition
+Ten separate pages: Home, Tours, Cabs, Boats, Stays, Family, Destinations, Gallery, Planner, Travel Guide. Original scroll-responsive 3D cab rendered with Canvas; no external animation package. Eight genuine destination photographs from Wikimedia Commons are stored locally, resized and WebP encoded. Original license terms and credits remain attached; see gallery.html#photo-credits and PHOTO_CREDITS.md. Vehicle visuals are illustrative; the accommodation page does not represent verified hotel inventory.
