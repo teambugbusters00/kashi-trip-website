@@ -19,5 +19,5 @@ Published reference fares: [official website](https://shrikashitrip.com/) and [b
 ### Photo-rich multi-page edition
 Ten separate pages: Home, Tours, Cabs, Boats, Stays, Family, Destinations, Gallery, Planner, Travel Guide. Original scroll-responsive 3D cab rendered with Canvas; no external animation package. Eight genuine destination photographs from Wikimedia Commons are stored locally, resized and WebP encoded. Original license terms and credits remain attached; see gallery.html#photo-credits and PHOTO_CREDITS.md. Vehicle visuals are illustrative; the accommodation page does not represent verified hotel inventory.
 
-### Scroll-linked track
-A persistent canvas-rendered 3D cab follows a visible curved road with full-page scroll progress. On smaller screens it compacts into a small corner panel; users may minimise it. Motion respects reduced-motion preferences and is illustrative only.
+### Page-wide 3D route (reference revision)
+The cab is a transparent, click-through canvas overlay that travels along a winding gold SVG route directly over the website. It begins on the upper right, sweeps diagonally left and down on scroll, and follows additional section-dependent waypoints. No floating card. The visible motion toggle and reduced-motion preference allow visitors to disable it. The larger interactive cab model remains on the dedicated Cabs page.
