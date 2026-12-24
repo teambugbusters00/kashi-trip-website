@@ -11,3 +11,7 @@ A mobile-first travel experience prototype by [KLYRO Labs](https://klyrolabs.in)
 Run locally: `python3 -m http.server 8000`, then open http://localhost:8000.
 Deploy as a static site from repository root, with no build command.
 Published reference fares: [official website](https://shrikashitrip.com/) and [boat information](https://shrikashitrip.com/boat-booking-in-varanasi-for-ganga-aarti/). Always confirm actual pricing, capacity, road distance and availability. Visuals are illustrative.
+
+### Added in the enhanced demo
+- Three curated trip templates, side-by-side trip comparison, interactive schematic destination explorer.
+- Browser-local departure checklist and save/restore itinerary, print-friendly plan. No tracking or transmission to a server.
